@@ -19,3 +19,21 @@ The notebook is designed to:
 - build `index_complete.parquet`;
 - run the training campaign with auto-resume;
 - package outputs for download.
+
+## Kaggle publishing
+
+This repository now includes `kernel-metadata.json` for the existing Kaggle
+notebook slug:
+
+- `ezynsegnane/ezyx-atlas-a-kaggle`
+
+Once the Kaggle API token is available locally, the notebook can be updated with:
+
+```bash
+kaggle kernels push -p .
+```
+
+The metadata enables:
+- GPU
+- Internet access
+- dataset source `garethwmch/ptb-xl-1-0-3`
